@@ -51,7 +51,7 @@ function App() {
           value={Email}
           onChange={(e) => setEmail(e.target.value)}
           helperText="Please enter a valid email"
-          errorMessage="Invalid email"
+          // errorMessage="Invalid email"
           variant="outlined"
         />
       </section>
